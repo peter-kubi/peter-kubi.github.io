@@ -1,0 +1,903 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黑珍珠餐厅_精致中餐指南_国产美食榜单</title>
+<meta name="description" content="黑珍珠餐厅官方品牌站，汇聚江浙川粤精致中餐与主厨私宴，提供预订咨询、时令菜单与沉浸式餐饮体验，感受东方风味与匠心款待。">
+<meta name="keywords" content="黑珍珠餐厅,精致中餐,黑珍珠餐厅指南,主厨私宴">
+<link rel="canonical" href="https://www.heizhenzhu-restaurant.cn/">
+<meta property="og:title" content="黑珍珠餐厅_精致中餐指南_国产美食榜单">
+<meta property="og:description" content="黑珍珠餐厅品牌官方网站，江浙川粤风味与主厨私宴，专注精致中餐体验。">
+<meta property="og:type" content="website">
+<meta name="robots" content="index,follow">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Restaurant",
+  "name":"黑珍珠餐厅",
+  "url":"https://www.heizhenzhu-restaurant.cn/",
+  "description":"黑珍珠餐厅品牌官方网站，主打精致中餐、时令私宴与东方风味款待。",
+  "servesCuisine":["江浙菜","川菜","粤菜","精致中餐"],
+  "priceRange":"¥¥¥¥",
+  "address":{"@type":"PostalAddress","addressCountry":"CN","addressLocality":"上海","streetAddress":"衡山路·臻味里 18 号"},
+  "telephone":"+86-21-5555-8800",
+  "openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"11:00","closes":"22:30"}]
+}
+</script>
+<style>
+:root{
+  --brand:#1d3a52;
+  --brand-2:#2c5f7c;
+  --accent:#c9a35a;
+  --accent-soft:#f0e5cf;
+  --ink:#17222b;
+  --ink-2:#4a5a66;
+  --line:#dfe6ea;
+  --bg:#f7f9fa;
+  --white:#ffffff;
+  --ok:#2f7d5d;
+  --shadow:0 10px 30px rgba(23,34,43,.08);
+  --shadow-hover:0 18px 44px rgba(23,34,43,.16);
+  --radius:16px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font-family:inherit;cursor:pointer;}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;font-weight:700;letter-spacing:.01em;}
+p{margin:0 0 1em;}
+.container{width:min(1160px,92vw);margin-inline:auto;}
+.section{padding:clamp(56px,7vw,96px) 0;}
+@media (max-width:768px){
+  .section{padding:44px 0;}
+}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0;}
+.logo{display:flex;align-items:center;gap:10px;font-size:1.15rem;font-weight:800;color:var(--brand);}
+.logo-mark{
+  width:34px;height:34px;border-radius:50%;
+  background:radial-gradient(circle at 32% 28%,#f5e8c8,#c9a35a 45%,#1d3a52 100%);
+  box-shadow:inset 0 0 0 2px rgba(255,255,255,.5);flex:0 0 auto;
+}
+.nav-toggle{
+  display:none;background:var(--white);border:1px solid var(--line);border-radius:10px;
+  padding:8px 12px;font-size:.95rem;color:var(--brand);font-weight:600;
+}
+.main-nav ul{display:flex;gap:4px;list-style:none;margin:0;padding:0;}
+.main-nav a{
+  display:block;padding:8px 13px;border-radius:10px;font-size:.93rem;font-weight:600;color:var(--ink-2);
+  transition:background .25s ease,color .25s ease;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--accent-soft);color:var(--brand);outline:none;}
+.main-nav a.active{color:var(--brand);background:var(--accent-soft);}
+.header-cta{
+  display:inline-block;padding:9px 18px;border-radius:999px;background:var(--brand);color:#fff;
+  font-size:.9rem;font-weight:700;transition:transform .2s ease,box-shadow .2s ease;
+}
+.header-cta:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(29,58,82,.3);}
+@media (max-width:900px){
+  .nav-toggle{display:inline-flex;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:var(--white);border-bottom:1px solid var(--line);
+    padding:10px 4vw 18px;display:none;box-shadow:var(--shadow);
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;}
+  .main-nav a{padding:12px 14px;}
+  .header-cta{display:none;}
+}
+
+/* ===== Hero ===== */
+.hero{position:relative;overflow:hidden;background:linear-gradient(135deg,#182f42 0%,#22506c 55%,#2c5f7c 100%);color:#fff;}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(201,163,90,.42),transparent 46%),
+             radial-gradient(circle at 10% 88%,rgba(255,255,255,.12),transparent 50%);
+  pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,56px);
+  align-items:center;padding:clamp(52px,7vw,96px) 0;
+}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);
+  border:1px solid rgba(201,163,90,.6);border-radius:999px;padding:5px 14px;margin-bottom:18px;
+}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3.2rem);margin-bottom:.4em;}
+.hero h1 span{color:var(--accent);}
+.hero-lead{font-size:clamp(1rem,1.5vw,1.13rem);color:rgba(255,255,255,.86);max-width:46ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:13px 26px;border-radius:999px;font-weight:700;font-size:.95rem;border:1px solid transparent;
+  transition:transform .2s ease,box-shadow .2s ease,background .25s ease,color .25s ease;
+}
+.btn-primary{background:var(--accent);color:#1a2a36;}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 28px rgba(0,0,0,.28);}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff;background:transparent;}
+.btn-ghost:hover{background:rgba(255,255,255,.12);transform:translateY(-2px);}
+.hero-visual{border-radius:22px;overflow:hidden;box-shadow:0 26px 60px rgba(0,0,0,.34);}
+.hero-stats{display:flex;flex-wrap:wrap;gap:28px;margin-top:34px;}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--accent);}
+.hero-stats div span{font-size:.84rem;color:rgba(255,255,255,.74);}
+@media (max-width:820px){
+  .hero-grid{grid-template-columns:1fr;padding:44px 0 56px;}
+  .hero-visual{order:-1;}
+}
+
+/* ===== Section headings ===== */
+.section-head{max-width:720px;margin-bottom:clamp(28px,4vw,46px);}
+.section-head .kicker{
+  color:var(--brand-2);font-weight:700;font-size:.85rem;letter-spacing:.18em;
+}
+.section-head h2{font-size:clamp(1.5rem,3vw,2.15rem);color:var(--brand);}
+.section-head p{color:var(--ink-2);}
+
+/* ===== Filters ===== */
+.filter-bar{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:26px;}
+.tag-btn{
+  padding:8px 17px;border-radius:999px;border:1px solid var(--line);background:var(--white);
+  color:var(--ink-2);font-size:.9rem;font-weight:600;transition:all .22s ease;
+}
+.tag-btn:hover{border-color:var(--brand-2);color:var(--brand);transform:translateY(-1px);}
+.tag-btn.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.filter-search{
+  margin-left:auto;display:flex;align-items:center;gap:8px;border:1px solid var(--line);
+  border-radius:999px;padding:6px 14px;background:var(--white);min-width:min(280px,100%);
+}
+.filter-search input{border:none;outline:none;font-size:.9rem;flex:1;color:var(--ink);background:transparent;}
+.filter-search input::placeholder{color:#9aa8b2;}
+@media (max-width:640px){.filter-search{margin-left:0;width:100%;}}
+
+/* ===== Cards ===== */
+.grid-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:22px;}
+.card{
+  background:var(--white);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  display:flex;flex-direction:column;transition:transform .3s ease,box-shadow .3s ease,border-color .3s ease;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#c7d6e0;}
+.card-img{position:relative;aspect-ratio:16/10;overflow:hidden;background:#e8eef2;}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease;}
+.card:hover .card-img img{transform:scale(1.07);}
+.badge{
+  position:absolute;top:12px;left:12px;background:rgba(29,58,82,.88);color:#fff;font-size:.74rem;
+  padding:4px 11px;border-radius:999px;letter-spacing:.05em;
+}
+.card-body{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1;}
+.card-body h3{font-size:1.06rem;color:var(--brand);margin-bottom:.4em;}
+.card-body p{font-size:.9rem;color:var(--ink-2);margin-bottom:1em;}
+.card-meta{display:flex;align-items:center;justify-content:space-between;font-size:.82rem;color:#6b7b87;margin-top:auto;}
+.card-actions{display:flex;gap:10px;margin-top:14px;}
+.icon-btn{
+  flex:1;display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  border:1px solid var(--line);background:var(--white);border-radius:10px;padding:9px 6px;
+  font-size:.85rem;font-weight:600;color:var(--ink-2);transition:all .22s ease;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand);}
+.icon-btn.liked{background:#fdeceb;border-color:#e29b95;color:#b64a41;}
+.icon-btn.saved{background:#eaf4ee;border-color:#9dc8b0;color:var(--ok);}
+.empty-msg{
+  grid-column:1/-1;text-align:center;padding:46px 20px;color:var(--ink-2);
+  border:1px dashed var(--line);border-radius:var(--radius);background:var(--white);
+}
+
+/* ===== Feature split ===== */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,52px);align-items:center;}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.split-list{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:14px;}
+.split-list li{
+  display:flex;gap:12px;padding:14px 16px;background:var(--white);border-radius:12px;
+  border:1px solid var(--line);font-size:.93rem;color:var(--ink-2);
+}
+.split-list li b{color:var(--brand);}
+.split-list .dot{
+  width:9px;height:9px;border-radius:50%;background:var(--accent);margin-top:9px;flex:0 0 auto;
+}
+@media (max-width:820px){.split{grid-template-columns:1fr;}}
+
+/* ===== Stats band ===== */
+.band{background:linear-gradient(120deg,#1d3a52,#2c5f7c);color:#fff;}
+.band-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding:clamp(40px,5vw,64px) 0;text-align:center;}
+.band-grid strong{display:block;font-size:clamp(1.6rem,3vw,2.3rem);color:var(--accent);}
+.band-grid span{font-size:.88rem;color:rgba(255,255,255,.78);}
+@media (max-width:680px){.band-grid{grid-template-columns:repeat(2,1fr);gap:30px 16px;}}
+
+/* ===== Story / timeline ===== */
+.story-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px;}
+.story-card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:26px 24px;
+  transition:transform .3s ease,box-shadow .3s ease;
+}
+.story-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);}
+.story-card .num{font-size:.8rem;letter-spacing:.2em;color:var(--accent);font-weight:700;}
+.story-card h3{font-size:1.05rem;color:var(--brand);margin-top:10px;}
+.story-card p{font-size:.9rem;color:var(--ink-2);margin-bottom:0;}
+
+/* ===== FAQ ===== */
+.faq-list{display:grid;gap:14px;max-width:880px;}
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;padding:18px 20px;
+  font-size:.98rem;font-weight:700;color:var(--brand);display:flex;justify-content:space-between;gap:14px;align-items:center;
+}
+.faq-q:hover{background:#f2f6f8;}
+.faq-q .chev{transition:transform .28s ease;color:var(--accent);font-size:1.1rem;flex:0 0 auto;}
+.faq-item.open .faq-q .chev{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 20px;}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:18px;}
+.faq-a p{font-size:.92rem;color:var(--ink-2);margin:0;}
+
+/* ===== Contact / booking ===== */
+.contact-wrap{
+  display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(22px,4vw,44px);
+  background:var(--white);border:1px solid var(--line);border-radius:22px;padding:clamp(24px,4vw,44px);box-shadow:var(--shadow);
+}
+@media (max-width:820px){.contact-wrap{grid-template-columns:1fr;}}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+@media (max-width:520px){.form-row{grid-template-columns:1fr;}}
+.field{display:flex;flex-direction:column;gap:6px;margin-bottom:14px;}
+.field label{font-size:.86rem;font-weight:600;color:var(--ink-2);}
+.field input,.field select,.field textarea{
+  border:1px solid var(--line);border-radius:10px;padding:11px 13px;font-size:.93rem;font-family:inherit;
+  color:var(--ink);background:#fbfcfd;transition:border-color .22s ease,box-shadow .22s ease;
+}
+.field input:focus,.field select:focus,.field textarea:focus{
+  outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(44,95,124,.16);
+}
+.form-note{font-size:.8rem;color:#7b8a95;}
+.form-feedback{font-size:.88rem;color:var(--ok);font-weight:600;min-height:1.4em;}
+.contact-info h3{color:var(--brand);font-size:1.1rem;}
+.contact-info dl{display:grid;grid-template-columns:auto 1fr;gap:10px 16px;font-size:.92rem;margin:16px 0 0;}
+.contact-info dt{color:var(--ink-2);font-weight:600;}
+.contact-info dd{margin:0;color:var(--ink);}
+
+/* ===== Footer ===== */
+.site-footer{background:#132430;color:rgba(255,255,255,.72);padding:56px 0 28px;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px;}
+@media (max-width:820px){.footer-grid{grid-template-columns:1fr 1fr;}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr;}}
+.footer-grid h4{color:#fff;font-size:.96rem;margin-bottom:14px;}
+.footer-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:9px;font-size:.88rem;}
+.footer-grid a:hover{color:var(--accent);}
+.footer-brand p{font-size:.88rem;max-width:34ch;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:36px;padding-top:20px;
+  display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;font-size:.82rem;
+}
+
+/* ===== Floating actions ===== */
+.float-dock{position:fixed;right:16px;bottom:18px;display:flex;flex-direction:column;gap:10px;z-index:70;}
+.float-btn{
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:var(--white);
+  color:var(--brand);font-size:1rem;display:grid;place-items:center;box-shadow:var(--shadow);
+  transition:transform .22s ease,background .22s ease,color .22s ease;
+}
+.float-btn:hover{transform:translateY(-4px);background:var(--brand);color:#fff;}
+#toTop{opacity:0;visibility:hidden;transition:opacity .3s ease,visibility .3s ease,transform .22s ease;}
+#toTop.show{opacity:1;visibility:visible;}
+
+/* ===== Toast / modal ===== */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);z-index:120;
+  background:#17303f;color:#fff;font-size:.88rem;padding:11px 22px;border-radius:999px;
+  box-shadow:0 14px 32px rgba(0,0,0,.28);opacity:0;visibility:hidden;transition:all .28s ease;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(19,36,48,.55);z-index:130;display:none;
+  align-items:center;justify-content:center;padding:20px;
+}
+.modal-mask.open{display:flex;}
+.modal-box{
+  background:var(--white);border-radius:18px;padding:28px 26px;max-width:440px;width:100%;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);animation:pop .28s ease;
+}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.97);}to{opacity:1;transform:none;}}
+.modal-box h3{color:var(--brand);font-size:1.12rem;}
+.modal-box p{font-size:.92rem;color:var(--ink-2);}
+.modal-close{
+  margin-top:12px;width:100%;padding:11px;border-radius:10px;border:none;background:var(--brand);
+  color:#fff;font-weight:700;font-size:.92rem;
+}
+.modal-close:hover{background:var(--brand-2);}
+
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="黑珍珠餐厅首页">
+      <span class="logo-mark" aria-hidden="true"></span>
+      黑珍珠餐厅
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#menu" class="nav-link">主厨菜单</a></li>
+        <li><a href="#story" class="nav-link">品牌故事</a></li>
+        <li><a href="#experience" class="nav-link">私宴体验</a></li>
+        <li><a href="#faq" class="nav-link">常见问题</a></li>
+        <li><a href="#reserve" class="nav-link">预订咨询</a></li>
+      </ul>
+    </nav>
+    <a class="header-cta" href="#reserve">立即预订</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">精致中餐 · 东方风味</span>
+        <h1 id="hero-title">黑珍珠餐厅，把时令与匠心<p>写进每一桌<span>中国味道</span></p></h1>
+        <p class="hero-lead">从江浙的清鲜婉约到川粤的浓香热烈，黑珍珠餐厅以当季食材为序、以主厨手艺为骨，为每一次相聚准备一席值得被记住的私宴。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#reserve">预订一席私宴</a>
+          <a class="btn btn-ghost" href="#menu">浏览主厨菜单</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>18</strong><span>年精致中餐沉淀</span></div>
+          <div><strong>6</strong><span>城精致门店</span></div>
+          <div><strong>140+</strong><span>道时令菜式</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1100&q=70"
+             width="1100" height="760" loading="eager"
+             alt="黑珍珠餐厅雅致包间内，主厨正在为宾客呈现时令精致中餐">
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU / FILTER -->
+  <section class="section" id="menu" aria-labelledby="menu-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">CHEF'S MENU</span>
+        <h2 id="menu-title">主厨菜单：按时节更迭的黑珍珠餐桌</h2>
+        <p>黑珍珠餐厅的菜单以二十四节气为线索更新，甄选当季河鲜、山珍与本地蔬果。以下六席为当季主推，可按风味或直接搜索菜名筛选，点击爱心可标记心仪菜品。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="tag-btn active" data-filter="all">全部菜席</button>
+        <button class="tag-btn" data-filter="jiangzhe">江浙风雅</button>
+        <button class="tag-btn" data-filter="chuanyue">川粤浓香</button>
+        <button class="tag-btn" data-filter="shiyu">时令私宴</button>
+        <label class="filter-search" for="dishSearch">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="dishSearch" placeholder="搜索菜名或食材，如：蟹粉、松茸" aria-label="搜索主厨菜单">
+        </label>
+      </div>
+
+      <div class="grid-cards" id="dishGrid">
+
+        <article class="card" data-cat="jiangzhe" data-keywords="蟹粉 河鲜 江浙 秋宴 汤羹">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=800&q=70"
+                 width="800" height="500" loading="lazy" alt="黑珍珠餐厅秋季主推的蟹粉时蔬汤羹，汤色清亮">
+            <span class="badge">江浙风雅</span>
+          </div>
+          <div class="card-body">
+            <h3>秋风蟹粉豆腐羹</h3>
+            <p>拆取当季河蟹蟹粉，与手作嫩豆腐同煨，汤色清亮、鲜味绵长，是黑珍珠餐厅秋季最受欢迎的序曲。</p>
+            <div class="card-meta"><span>鲜甜 · 汤羹</span><span>约 4 人份</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="128">♡ <span>128</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="jiangzhe" data-keywords="龙井 虾仁 清鲜 江浙 春宴">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=70"
+                 width="800" height="500" loading="lazy" alt="黑珍珠餐厅江浙风雅菜席的龙井虾仁摆盘，配碧绿春茶">
+            <span class="badge">江浙风雅</span>
+          </div>
+          <div class="card-body">
+            <h3>明前龙井清炒虾仁</h3>
+            <p>选用河虾现剥虾仁，配明前龙井茶汤轻炒，入口弹嫩、回甘清爽，呈现黑珍珠餐厅对清鲜的极致理解。</p>
+            <div class="card-meta"><span>清鲜 · 热菜</span><span>约 3 人份</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="96">♡ <span>96</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="chuanyue" data-keywords="川菜 花椒 鱼 江湖 香辣">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=70"
+                 width="800" height="500" loading="lazy" alt="黑珍珠餐厅川粤浓香菜席中的藤椒鲜鱼，红油与青花椒交叠">
+            <span class="badge">川粤浓香</span>
+          </div>
+          <div class="card-body">
+            <h3>青花椒藤椒鲜鱼</h3>
+            <p>现杀鲜鱼片薄汆烫，泼入青花椒与山茶油，麻香透亮而不掩鱼鲜，是黑珍珠餐厅川味精髓之作。</p>
+            <div class="card-meta"><span>麻香 · 热菜</span><span>约 4 人份</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="187">♡ <span>187</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="chuanyue" data-keywords="粤菜 烧鹅 脆皮 明炉 炭火">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1476124369491-e7addf5db371?auto=format&fit=crop&w=800&q=70"
+                 width="800" height="500" loading="lazy" alt="黑珍珠餐厅粤式明炉荔枝木烧鹅，外皮红亮酥脆">
+            <span class="badge">川粤浓香</span>
+          </div>
+          <div class="card-body">
+            <h3>荔枝木明炉烧鹅</h3>
+            <p>以荔枝木明炉慢烤，皮脆肉嫩、汁水丰盈，佐以梅子酱与薄饼，是黑珍珠餐厅粤味代表菜式。</p>
+            <div class="card-meta"><span>酥香 · 烧味</span><span>约 2 人份</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="152">♡ <span>152</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="shiyu" data-keywords="松茸 山珍 菌菇 时令 私宴">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=800&q=70"
+                 width="800" height="500" loading="lazy" alt="黑珍珠餐厅时令私宴上的炭烤松茸山珍，切片摆盘雅致">
+            <span class="badge">时令私宴</span>
+          </div>
+          <div class="card-body">
+            <h3>炭火松茸山珍</h3>
+            <p>当日空运鲜松茸，炭火轻炙后配海盐与山茶油，香气层次分明，黑珍珠餐厅私宴席上的点睛之笔。</p>
+            <div class="card-meta"><span>山珍 · 限量</span><span>每席限量</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="71">♡ <span>71</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="shiyu" data-keywords="燕窝 甜品 桂花 江南 私宴">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&w=800&q=70"
+                 width="800" height="500" loading="lazy" alt="黑珍珠餐厅私宴甜品桂花炖燕窝，盛于白瓷小盅">
+            <span class="badge">时令私宴</span>
+          </div>
+          <div class="card-body">
+            <h3>桂花蜜炖燕窝</h3>
+            <p>江南金桂与古法蜂蜜慢炖，清润不腻，为黑珍珠餐厅私宴画下温柔的句点。</p>
+            <div class="card-meta"><span>清润 · 甜品</span><span>每位一份</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="64">♡ <span>64</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- BAND -->
+  <section class="band" aria-label="黑珍珠餐厅数据">
+    <div class="container band-grid">
+      <div><strong>2018</strong><span>品牌创立年份</span></div>
+      <div><strong>24</strong><span>节气更新菜单</span></div>
+      <div><strong>92%</strong><span>宾客愿再次到访</span></div>
+      <div><strong>4.8</strong><span>大众口碑评分</span></div>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section class="section" id="story" aria-labelledby="story-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">BRAND STORY</span>
+        <h2 id="story-title">黑珍珠餐厅的品牌脉络</h2>
+        <p>黑珍珠餐厅相信，一席好饭的关键不在繁复，而在食物与时间的关系。十八年来，品牌始终围绕“时令、本味、款待”三件事打磨自己的精致中餐表达。</p>
+      </div>
+      <div class="story-grid">
+        <article class="story-card">
+          <span class="num">01 / 选材</span>
+          <h3>只跟节气打交道</h3>
+          <p>黑珍珠餐厅与江南、川渝、岭南的食材基地长期直连。河鲜按汛期采购，山珍按菌季入仓，蔬果以清晨直送为准，不用反季食材充数。</p>
+        </article>
+        <article class="story-card">
+          <span class="num">02 / 手艺</span>
+          <h3>把主厨放回灶台前</h3>
+          <p>品牌厨师团队以十年以上中餐功底为门槛，每一道黑珍珠餐厅菜式都经过内部盲测与节气复核，摆盘克制，味道先行。</p>
+        </article>
+        <article class="story-card">
+          <span class="num">03 / 空间</span>
+          <h3>为相聚留出余量</h3>
+          <p>桌距、灯光与背景声压都经过反复调校，让黑珍珠餐厅既能承接家庭团圆，也能安放商务与纪念日的分寸感。</p>
+        </article>
+        <article class="story-card">
+          <span class="num">04 / 款待</span>
+          <h3>被记住的是细节</h3>
+          <p>从入座时的温茶与热巾，到离席时的时令小礼，黑珍珠餐厅把服务重心放在“提前一步”的自然关照上，不喧宾夺主。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="section" id="experience" aria-labelledby="exp-title" style="background:#eef3f6;">
+    <div class="container split">
+      <div>
+        <div class="section-head" style="margin-bottom:0;">
+          <span class="kicker">PRIVATE DINING</span>
+          <h2 id="exp-title">私宴体验：黑珍珠餐厅的六道式节奏</h2>
+          <p>一场完整的黑珍珠餐厅私宴，通常由六道式的起承转合构成。席间穿插茶汤、器皿与侍酒讲解，让味觉的推进有喘息，也有期待。</p>
+        </div>
+        <ul class="split-list">
+          <li><span class="dot" aria-hidden="true"></span><span><b>迎宾 · 一盏时令茶</b>　以当季花草或陈年乌龙开席，唤醒味蕾，也为整席定下清雅基调。</span></li>
+          <li><span class="dot" aria-hidden="true"></span><span><b>前调 · 冷盘与渍物</b>　三道小碟与主菜同源，咸鲜酸辣各自分明，为主厨菜单做情绪铺垫。</span></li>
+          <li><span class="dot" aria-hidden="true"></span><span><b>主线 · 河鲜与山珍</b>　以清蒸、慢炖为主的招牌段落，强调食材本味与火候的准确。</span></li>
+          <li><span class="dot" aria-hidden="true"></span><span><b>高潮 · 浓香与炙烤</b>　川粤风味与炭火香气登场，油脂与香料在味蕾上放大情绪。</span></li>
+          <li><span class="dot" aria-hidden="true"></span><span><b>收束 · 时蔬与汤</b>　以一蔬一汤回甘，让整席有落点而不仓促。</span></li>
+          <li><span class="dot" aria-hidden="true"></span><span><b>尾声 · 甜品与小礼</b>　清润甜品收口，离席时奉上时令伴手小礼，完成一次完整款待。</span></li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=900&q=70"
+             width="900" height="1100" loading="lazy"
+             alt="黑珍珠餐厅私宴席位，暖光下的长桌与精致中式器皿">
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">关于黑珍珠餐厅的常见问题</h2>
+        <p>预订前最常被问到的几件事，我们整理如下，点击标题可展开查看。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item open">
+          <button class="faq-q" aria-expanded="true">黑珍珠餐厅是否需要提前预订？<span class="chev" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>建议提前三至七天预订，周末与节令期间席位紧张。黑珍珠餐厅支持线上预订咨询，也接受电话预约，私宴包间需加收席位费。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">有忌口或过敏食材怎么办？<span class="chev" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>预订时请在备注中说明忌口、过敏与宗教信仰饮食要求，黑珍珠餐厅主厨会提前调整菜式。如为全素食或忌海鲜，可另配一席时蔬菜单。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">黑珍珠餐厅的菜单多久更新一次？<span class="chev" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>常规菜式每季度微调，招牌段落按二十四节气轮换。每年春季与秋季各有一次完整的菜单焕新，届时会同步在官网公布。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">私宴包间可以自带酒水吗？<span class="chev" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>黑珍珠餐厅允许自带部分酒水，按品类收取合理开瓶服务费。席间侍酒师可协助醒酒与佐餐搭配，也可直接选用品牌自有酒单。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">儿童与长者同席有额外安排吗？<span class="chev" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以提前备注。黑珍珠餐厅会为儿童准备少盐软食小份菜，为长者安排清淡易嚼的汤羹，并调整出菜节奏，避免等待过久。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESERVE -->
+  <section class="section" id="reserve" aria-labelledby="reserve-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">RESERVATION</span>
+        <h2 id="reserve-title">预订咨询与到店信息</h2>
+        <p>填写下表提交预订意向，黑珍珠餐厅客服将在一个工作日内回电确认席位居数与菜单方案。</p>
+      </div>
+      <div class="contact-wrap">
+        <form id="reserveForm" novalidate>
+          <div class="form-row">
+            <div class="field">
+              <label for="guestName">称呼</label>
+              <input type="text" id="guestName" name="name" placeholder="如：陈女士" required>
+            </div>
+            <div class="field">
+              <label for="guestPhone">联系电话</label>
+              <input type="tel" id="guestPhone" name="phone" placeholder="用于确认席位" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label for="guestDate">到店日期</label>
+              <input type="date" id="guestDate" name="date" value="2026-12-26">
+            </div>
+            <div class="field">
+              <label for="guestPax">用餐人数</label>
+              <select id="guestPax" name="pax">
+                <option>2 位</option>
+                <option selected>4 位</option>
+                <option>6 位</option>
+                <option>8 位及以上（私宴包间）</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="guestNote">忌口或席间备注</label>
+            <textarea id="guestNote" name="note" rows="3" placeholder="例如：不吃香菜、需儿童座椅、纪念日布置"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="background:var(--brand);color:#fff;width:100%;">提交预订意向</button>
+          <p class="form-note" style="margin-top:12px;">提交即表示同意我们仅将信息用于本次预订联络，不作他用。</p>
+          <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+        </form>
+        <div class="contact-info">
+          <h3>到店信息</h3>
+          <p style="font-size:.92rem;color:var(--ink-2);">黑珍珠餐厅示味馆位于城市安静街区，步行可达地铁出口，提供免费泊车与代客泊位。</p>
+          <dl>
+            <dt>地址</dt><dd>衡山路·臻味里 18 号</dd>
+            <dt>订座</dt><dd>+86-21-5555-8800</dd>
+            <dt>营业</dt><dd>每日 11:00 – 22:30</dd>
+            <dt>私宴</dt><dd>6 间独立包间，需提前三日预约</dd>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h4>黑珍珠餐厅</h4>
+        <p>以时令为本、以手艺为骨，专注精致中餐与东方风味款待，为每一次相聚准备一席值得被记住的滋味。</p>
+      </div>
+      <div>
+        <h4>主厨菜单</h4>
+        <ul>
+          <li><a href="#menu">江浙风雅菜席</a></li>
+          <li><a href="#menu">川粤浓香菜席</a></li>
+          <li><a href="#menu">时令私宴席</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>品牌</h4>
+        <ul>
+          <li><a href="#story">黑珍珠餐厅故事</a></li>
+          <li><a href="#experience">私宴体验</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <ul>
+          <li><a href="#reserve">预订咨询</a></li>
+          <li><a href="tel:+862155558800">+86-21-5555-8800</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 黑珍珠餐厅 保留所有权利</span>
+      <span>精致中餐 · 时令私宴 · 东方风味</span>
+    </div>
+  </div>
+</footer>
+
+<div class="float-dock">
+  <button class="float-btn" id="copyLink" title="复制页面链接" aria-label="复制页面链接">🔗</button>
+  <button class="float-btn" id="toTop" title="回到顶部" aria-label="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">收藏提示</h3>
+    <p id="modalText">已加入您的黑珍珠餐厅心仪菜席清单。</p>
+    <button class="modal-close" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 900){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-link'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){ a.classList.remove('active'); });
+          var link = navLinks.find(function(a){ return a.getAttribute('href') === '#' + en.target.id; });
+          if(link) link.classList.add('active');
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ obs.observe(s); });
+  }
+
+  /* 筛选与搜索 */
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#dishGrid .card'));
+  var searchInput = document.getElementById('dishSearch');
+  var dishGrid = document.getElementById('dishGrid');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var kw = (card.getAttribute('data-keywords') || '') + ' ' + card.querySelector('h3').textContent + ' ' + card.querySelector('p').textContent;
+      var matchCat = (currentFilter === 'all') || (cat === currentFilter);
+      var matchQ = !q || kw.toLowerCase().indexOf(q) > -1;
+      var visible = matchCat && matchQ;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    var empty = document.getElementById('emptyMsg');
+    if(shown === 0){
+      if(!empty){
+        empty = document.createElement('div');
+        empty.className = 'empty-msg';
+        empty.id = 'emptyMsg';
+        empty.textContent = '暂未找到匹配的菜席，换一个食材或风味关键词试试。';
+        dishGrid.appendChild(empty);
+      }
+    } else if(empty){
+      empty.remove();
+    }
+  }
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      if(liked){
+        span.textContent = base + 1;
+        btn.innerHTML = '♥ <span>' + (base + 1) + '</span>';
+        btn.classList.add('liked');
+      } else {
+        btn.innerHTML = '♡ <span>' + base + '</span>';
+      }
+    });
+  });
+
+  /* 收藏 + 弹窗 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  var dishName;
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      var title = btn.closest('.card').querySelector('h3').textContent;
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      if(saved){
+        modalTitle.textContent = '已收藏此菜席';
+        modalText.textContent = '「' + title + '」已加入您的黑珍珠餐厅心仪清单，到店时可直接向服务人员出示。';
+        modal.classList.add('open');
+      }
+    });
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){
+    modal.classList.remove('open');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) modal.classList.remove('open');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modal.classList.remove('open');
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(it){
+        it.classList.remove('open');
+        it.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制，可分享给同行好友');
+      }).catch(function(){
+        showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 预订表单 */
+  var form = document.getElementById('reserveForm');
+  var feedback = document.getElementById('formFeedback');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('guestName').value.trim();
+    var phone = document.getElementById('guestPhone').value.trim();
+    if(!name || !phone){
+      feedback.style.color = '#b64a41';
+      feedback.textContent = '请填写称呼与联系电话，方便黑珍珠餐厅客服与您确认席位。';
+      return;
+    }
+    feedback.style.color = 'var(--ok)';
+    feedback.textContent = '已收到您的预订意向，黑珍珠餐厅客服将在一个工作日内回电确认，感谢耐心等待。';
+    form.reset();
+    document.getElementById('guestDate').value = '2026-12-26';
+    showToast('预订意向提交成功');
+  });
+})();
+</script>
+</body>
+</html>
